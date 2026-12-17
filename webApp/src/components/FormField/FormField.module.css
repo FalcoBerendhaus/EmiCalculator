@@ -1,0 +1,45 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.input:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
+.inputInvalid {
+  border-color: var(--error-color);
+}
+
+.suffix {
+  min-width: 40px;
+  color: var(--text-muted-color);
+  font-size: 14px;
+}
+
+.error {
+  margin: 0;
+  color: var(--error-color);
+  font-size: 13px;
+}

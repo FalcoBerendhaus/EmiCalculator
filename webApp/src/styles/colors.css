@@ -1,0 +1,20 @@
+/* All colors of the app. Change them here and every component follows. */
+:root {
+  --primary-color: #000099;
+  --primary-color-dark: #000066;
+  --primary-color-light: #eef1fb;
+
+  --secondary-color: #ff6600;
+
+  --background-color: #f4f5f8;
+  --surface-color: #ffffff;
+
+  --error-color: #c4002f;
+  --error-background-color: #fdecef;
+
+  --text-color: #1a1a1a;
+  --text-muted-color: #555555;
+  --text-on-primary-color: #ffffff;
+  --border-color: #c4c9d4;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
